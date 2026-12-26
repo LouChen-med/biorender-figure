@@ -1,4 +1,4 @@
 interface:
   display_name: "BioRender 综述插图与个人素材总库"
-  short_description: "先看参考图和私有总库，再收集原生图标与模板、整批校对并保存原图和矢量备选"
-  default_prompt: "请用 $biorender-figure 先核实我的个人目录和已有素材。对照参考图筛选原生图标与大模板，按整批核对，保留原图并准备矢量备选。"
+  short_description: "独立检索图标和模板，按清单或文稿提取素材，也可继续绘图"
+  default_prompt: "请用 $biorender-figure 只检索相关图标与模板，列出带编号的候选和预览，暂不提取。"
