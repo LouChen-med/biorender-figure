@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科研插图 · 素材总库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f5;font:15px/1.6 system-ui,"Microsoft YaHei";color:#203f42}
+header{background:#123c42;color:white;padding:32px 6vw}small{letter-spacing:2px;color:#9cd3bd;font-weight:600}h1{margin:8px 0 16px;font-size:29px}
+nav{display:flex;gap:10px;flex-wrap:wrap}input,button,select{padding:11px 16px;border:1px solid #ccdcd6;border-radius:7px;background:white;font:inherit;color:#153d44}input{min-width:260px;flex:1} button{cursor:pointer}
+#types{margin:23px 6vw 12px}button.on{background:#10766f;border-color:#10766f;color:#fff}
+#stats{margin:0 6vw 16px;color:#53706c}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:0 6vw 60px}
+article{display:flex;flex-direction:column;border-radius:10px;background:white;border:1px solid #dfe6e2;padding:20px;overflow-wrap:anywhere}
+article div{font-size:13px;color:#14786c}a{font-size:17px;text-decoration:none;color:#183c49;font-weight:650;margin:10px 0}a:hover{text-decoration:underline}span{font-size:13px;color:#6b7a78}
+article p{font-size:14px;margin:9px 0;color:#86613c}article button{margin-top:auto;align-self:start;font-size:13px;padding:4px 10px}
+</style><header><small>SCIENTIFIC ILLUSTRATION</small><h1>科研插图 · 素材总库</h1><nav><input type="search" placeholder="搜中文、英文、组件名或关键词" id="q"><select id="cat"><option value="">全部分类</option></select><button id="clear">重置</button></nav></header>
+<nav id="types"></nav><div id="stats"></div><main id="list"></main>
+<script>
+const rows=/*CATALOG*/[], el=id=>document.getElementById(id)
+let type=''
+const make=(parent,tag,t)=>{let x=document.createElement(tag);x.textContent=t;parent.append(x);return x}
+for(let c of new Set(rows.map(r=>r[0]))) make(el('cat'),'option',c)
+for(let k of ['',...new Set(rows.map(r=>r[1]))]){let b=make(el('types'),'button',(k||'全部')+'  '+rows.filter(r=>!k||r[1]==k).length); b.dataset.k=k;b.onclick=()=>{type=k;show()}}
+function show(){
+const words=el('q').value.trim().toLowerCase().split(/\s+/)
+const data=rows.filter(r=>(!type||type==r[1])&&(!el('cat').value||el('cat').value==r[0])&&words.every(w=>r.join(' ').toLowerCase().includes(w)))
+for(let b of el('types').children)b.classList.toggle('on',b.dataset.k==type)
+el('stats').textContent='匹配 '+data.length+' 条 · 点击名称打开原图、作品或官方页面'
+el('list').replaceChildren()
+for(let [c,k,n,u,w,d] of data){
+let card=make(el('list'),'article','')
+make(card,'div',c+'  /  '+k)
+let a=make(card,'a',n+'  ↗'); a.href=u; a.target='_blank';a.rel='noopener'
+make(card,'span',w);make(card,'p',d)
+let copy=make(card,'button','复制名称');copy.onclick=async()=>{await navigator.clipboard.writeText(n);copy.textContent='已复制'}
+}}
+el('q').oninput=el('cat').onchange=show
+el('clear').onclick=()=>{el('q').value='';el('cat').value='';type='';show()};show()
+</script></html>

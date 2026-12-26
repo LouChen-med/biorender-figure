@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>独立图库 · BioRender 素材总库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#173149;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}a,button,input,select{font:inherit}a,button,select{cursor:pointer}button,a{color:inherit;text-decoration:none}button{background:none;border:0}body>header{background:#102e43;color:#fff}header>div,main{max-width:1570px;margin:auto;padding:22px 4%}header>div,nav,.line,footer,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header>div{justify-content:space-between}h1,h2,h3,p{margin:0}h1{font-weight:600;font-size:25px;letter-spacing:.04em}small{font-size:12px;color:#597386}header small{color:#89e0cd;font-weight:600;letter-spacing:2px;font-size:11px}header a{color:#c6dbe4;font-size:13px}header a:hover{text-decoration:underline}label{display:flex;gap:9px;padding:0 14px;align-items:center;background:white;border-radius:10px;width:min(460px,100%);color:#46687e}input{width:100%;height:44px;border:none;outline:none;color:#102e43}label:focus-within{outline:3px solid #68c8ba}nav{gap:7px;margin-bottom:18px}nav button,.sub,select,.actions a,.actions button,footer button{border:1px solid #d6e0e8;border-radius:8px;background:white;padding:8px 14px;font-weight:500}nav button.on,.actions a.primary,.sub{background:#087965;border-color:#087965;color:white}nav b{font-weight:500;margin-left:8px;font-size:12px;opacity:.8}nav button:hover,footer button:hover,.actions a:hover,.actions button:hover{border-color:#078674}select{padding:8px 9px}#category{margin-left:auto}#info{margin-left:auto;color:#5c7486}.line{margin-bottom:15px}.line h2{font-size:19px}.line .sub{padding:6px 11px;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(192px,100%),1fr));gap:15px}.wide{grid-template-columns:repeat(auto-fill,minmax(min(335px,100%),1fr))}.card{display:flex;flex-direction:column;min-width:0;border:1px solid #dce4eb;padding:0;text-align:left;overflow:hidden;background:#fff;border-radius:12px;transition:border .12s,box-shadow .12s}.card:hover{border-color:#309788;box-shadow:0 5px 16px #203f5913}.art{width:100%;position:relative;display:grid;place-items:center;background:#fff;height:168px;padding:15px}.art img{width:100%;height:138px;object-fit:contain}.wide .art{height:auto;aspect-ratio:16/9;padding:4px}.wide .art img{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}.descr{padding:12px 14px;width:100%;border-top:1px solid #edf1f4;flex:1;display:flex;flex-direction:column}.descr strong{font-size:15px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.descr span{font-size:12px;color:#576e81;overflow-wrap:anywhere;padding:3px 0 10px;display:block}.descr small{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:auto;color:#597386}.descr i{color:#087765;font-style:normal;font-weight:600}.badge{border-radius:4px;background:#e6f3f0;color:#14705f;padding:3px 7px;font-size:12px;font-weight:600}.missing{color:#93703b;background:#f9f1e1}#empty{padding:46px;text-align:center}dialog{padding:0;border:0;border-radius:16px;width:min(1050px,94vw);max-height:94vh;color:#173149}dialog::backdrop{background:#0b2439aa}#detail{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(325px,1fr)}.zoom{display:grid;place-items:center;padding:26px;background-color:#f4f7f9;background-image:repeating-conic-gradient(#e6edf2 0 25%,transparent 0 50%);background-size:22px 22px;min-height:420px}.zoom img{max-height:68vh;width:100%;object-fit:contain}.dark .zoom,.dark .art{background:#233c4e}.copy{padding:44px 26px 28px;overflow-wrap:anywhere}.copy h2{font-size:23px;margin:13px 0 2px}.copy h3{font-weight:400;font-size:15px;color:#577184}.copy p{margin-top:16px}.path{font:12px/1.6 Consolas,"Microsoft YaHei",sans-serif;background:#f2f5f8;padding:10px;border-radius:6px;user-select:all}.actions{gap:7px;margin-top:20px;font-size:13px}.actions>*{padding:7px 9px!important}#close{position:absolute;top:8px;right:10px;font-size:22px;background:white;color:#163850;border-radius:50%;line-height:32px;width:34px}footer{justify-content:center;margin:25px 0}footer button:disabled{opacity:.35;cursor:default}#hint{font-size:12px;color:#627687;margin-top:20px;border-top:1px solid #dde5eb;padding:14px 0 4px}#tone{color:#176b63}#focus{color:#137863}#focus:empty{display:none}@media(max-width:760px){#detail{display:block}.zoom{min-height:190px}.zoom img{max-height:30vh}#category{margin-left:0}.copy{padding:20px}.grid:not(.wide){grid-template-columns:repeat(2,minmax(0,1fr))}nav button{padding:7px 9px}.art{height:130px}.art img{height:100px}header>div,main{padding:16px}header a{display:none}}
+</style>
+<header><div><div><small>BIORENDER　 /　 LOCAL COLLECTION</small><h1>独立图库</h1></div>
+<label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" placeholder="搜索图名、细胞、器官、编号或英文名称" aria-label="搜索"></label>
+<a href="图库匹配清单.csv">匹配清单 ↓</a><a href="素材总库.html">原书签库 ↗</a></div></header>
+<main><nav id="tabs"></nav><div class="line"><h2 id="heading"></h2><span id="info"></span><button id="tone">切换底色</button><button id="reset">重置</button></div>
+<div class="line" id="focus"></div><div id="list" class="grid"></div><p id="empty" hidden>没有符合条件的素材。请切换分类或清除搜索词。</p>
+<footer><button id="prev">上一页</button><span id="num"></span><button id="next">下一页</button></footer>
+<p id="hint">本地文件可直接打开。模板的 POTX 保留独立图片对象与原有文字，可选的 SVG 为自动描摹，复杂渐变、细线与半透明细节以原图为准。组件名称优先采用源文件标签，未命名的局部按所属图归类。仅书签条目需要联网查看。此图库供本地核查，正式使用时请核对来源和许可。</p></main>
+<dialog id="box"><button id="close" aria-label="关闭">×</button><div id="detail"></div></dialog>
+<script>
+const raw=__DATA__;
+const $=s=>document.getElementById(s), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const paths=new Map(raw.filter(r=>r.file).map(r=>[r.file,r])), local=s=>s.split('/').map(encodeURIComponent).join('/'), full=s=>decodeURIComponent(new URL(local(s),location.href).pathname).replace(/^\/([A-Z]:)/i,'$1').replaceAll('/','\\');
+const groups={'图标':'icons','模板':'templates','模板组件':'parts','图标组件':'layers','演示组件':'demo','全部图片':'all','仅书签':'missing'};
+const all=Object.keys(groups), titleFor=()=>all.find(t=>groups[t]===location.hash.slice(1))||'图标';
+let tab=titleFor(),cat='',page=0,inside=null,items=[],curr=null;
+const size=42;
+raw.forEach((r,i)=>{r.id=i;r.match=[r.title,r.cn,r.primary_cat||r.cat,r.independent||r.file,r.independent?"":r.keyword,r.code,r.no].join(' ').toLowerCase()});
+function matches(r,t){return t==='全部图片'?!!r.file:t==='图标'?r.kind==='图标'||!!r.independent||!!r.vector&&r.kind==='演示组件':t===r.kind}
+function draw(){
+ const words=$('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ const pool=raw.filter(r=>(!cat||(tab==='图标'&&r.independent?r.independent.split('/')[1]:r.cat)===cat)&&words.every(w=>r.match.includes(w)));
+ $('tabs').innerHTML=all.map(t=>'<button data-t="'+t+'" class="'+(tab===t&&!inside?'on':'')+'">'+t+'<b>'+pool.filter(r=>matches(r,t)).length+'</b></button>').join('')+'<select aria-label="按分类筛选" id="category"><option value="">全部分类</option>'+Array.from(new Set(raw.map(r=>r.cat))).sort().map(c=>'<option '+(cat===c?'selected':'')+'>'+c+'</option>').join('')+'</select>';
+ $('category').onchange=e=>{cat=e.target.value;page=0;inside=null;draw()};
+ items=inside?inside.children.map(p=>paths.get(p)).filter(r=>words.every(w=>r.match.includes(w))):pool.filter(r=>matches(r,tab));
+ if(tab==='图标'&&!inside)items.sort((a,b)=>Number(!!a.independent)-Number(!!b.independent));
+ $('heading').textContent=inside?inside.cn+' · 独立组件':({'图标':'独立图标','模板':'解组模板','仅书签':'待补充原图'})[tab]||tab;
+ $('focus').innerHTML=inside?'<button class="sub" id="back">← 返回'+inside.kind+'</button> '+esc(inside.title):'';
+ if(inside)$('back').onclick=()=>switchTo(inside.kind);
+ $('info').textContent='共 '+items.length+' 项'+(tab==='模板'&&!inside?'　 PNG + POTX':'');
+ $('list').className='grid'+(tab==='模板'&&!inside?' wide':'');
+ $('list').innerHTML=items.slice(page*size,page*size+size).map(r=>'<button class="card" data-n="'+r.id+'">'+(r.file?'<div class="art"><img loading="lazy" decoding="async" src="'+local(r.file)+'" alt="'+esc(r.cn)+'"></div>':'')+'<div class="descr"><strong>'+esc(r.cn)+'</strong><span>'+esc(r.title)+'</span><small><i>'+esc(r.code||r.kind)+'</i> '+(r.file?(r.potx?r.children.length+' 张组件':r.width+' × '+r.height):'待补充')+'</small></div></button>').join('');
+ $('empty').hidden=items.length>0;
+ $('num').textContent=(page+1)+' / '+Math.max(1,Math.ceil(items.length/size));$('prev').disabled=!page;$('next').disabled=(page+1)*size>=items.length;
+}
+function switchTo(t,reset=false){
+ inside=null;tab=t;page=0;if(reset){cat='';$('q').value=''}
+ if(location.hash!=='#'+groups[t]) location.hash=groups[t];draw()
+}
+window.onhashchange=()=>{if(tab!==titleFor())switchTo(titleFor())}
+$('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b)switchTo(b.dataset.t)};
+$('reset').onclick=()=>switchTo(tab,true);
+$('q').oninput=()=>{page=0;if(!inside&&tab!=='仅书签'&&$('q').value.trim()&&!raw.some(r=>matches(r,tab)&&(!cat||cat===r.cat)&&r.match.includes($('q').value.toLowerCase().trim())))tab='全部图片';draw()};
+$('tone').onclick=()=>document.body.classList.toggle('dark');
+for(const [id,n] of [['prev',-1],['next',1]])$(id).onclick=()=>{page+=n;draw();window.scrollTo(0,0)};
+function show(r){
+ curr=r;
+ $('detail').innerHTML='<div class="zoom">'+(r.file?'<img alt="'+esc(r.cn)+'" src="'+local(r.file)+'">':'待补充原图')+'</div><div class="copy"><span class="badge">'+(r.primary_cat||r.cat)+'　/　'+r.how+'</span><h2>'+esc(r.cn)+'</h2><h3>'+esc(r.title)+'</h3><p>'+esc(r.note)+'</p>'+
+ (r.file?'<p>'+r.width+' × '+r.height+' px　·　'+esc(r.source)+(r.page?' 第 '+r.page+' 页':'')+'</p><p class="path">'+esc(full(r.independent||r.file))+'</p>':'')+
+ '<div class="actions">'+(r.potx?'<a class="primary" href="'+local(r.potx)+'" download>可编辑模板 ↓</a>':'')+(r.file?'<a target="_blank" rel="noopener" href="'+local(r.independent||r.file)+'">打开原图</a><button id="cp">复制路径</button>':'')+
+ (r.vector?'<a target="_blank" rel="noopener" href="'+local(r.vector)+'">SVG 描摹版</a>':'')+
+ (r.children?.length?'<button class="primary" id="parts">查看组件 · '+r.children.length+'</button>':'')+
+ r.parents.map(p=>'<button data-parent="'+paths.get(p).id+'">原图 · '+esc(paths.get(p).cn)+'</button>').join('')+
+ (r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">BioRender ↗</a>':'')+'</div></div>';
+ if($('cp'))$('cp').onclick=async()=>{await navigator.clipboard.writeText(full(curr.independent||curr.file));$('cp').textContent='已复制'};
+ if($('parts'))$('parts').onclick=()=>{$('box').close();inside=r;page=0;cat='';$('q').value='';draw();window.scrollTo(0,0)};
+ if(!$('box').open)$('box').showModal();
+}
+$('list').onclick=e=>{const b=e.target.closest('[data-n]');if(b)show(raw[Number(b.dataset.n)])};
+$('detail').onclick=e=>{if(e.target.dataset.parent)show(raw[Number(e.target.dataset.parent)])};
+$('close').onclick=()=>$('box').close();
+$('box').onclick=e=>{if(e.target===$('box'))$('box').close()};
+draw()
+</script></html>
